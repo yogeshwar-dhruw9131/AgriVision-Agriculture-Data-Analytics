@@ -1,0 +1,19 @@
+AgriVision Business Insights
+============================
+
+1. Highest Production Crop: Sugarcane (1,828,737.48 tons)
+2. Highest Production State: Bihar (381,930.51 tons)
+3. Highest Yield District: Raipur (16.675 ton/ha)
+4. Most Profitable Crop: Sugarcane (5,022,855.62)
+5. Best Season: Kharif (4.811 average yield)
+6. Average Rainfall: 952.50 mm
+7. Average Temperature: 26.53 °C
+8. Production Trend: Production has shown a positive upward trend over the years.
+9. Top Performing District: Ludhiana (247,637.61 tons)
+10. Top Performing Crop: Sugarcane (29.159 ton/ha)
+
+Summary KPIs:
+- Total Production: 2,388,051.29 tons
+- Total Area: 624,270.57 hectares
+- Average Yield: 4.078 ton/ha
+- Total Profit: 22,216,960.05
