@@ -1,0 +1,13 @@
+.venv/
+env/
+__pycache__/
+src/
+data/
+charts/
+README.md
+requirements.txt
+LICENSE
+.gitignore
+.git/
+outputs/*.csv
+outputs/*.txt
