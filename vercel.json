@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "builds": [
+    { "src": "index.html", "use": "@vercel/static" },
+    { "src": "outputs/agri_dashboard.html", "use": "@vercel/static" }
+  ]
+}
